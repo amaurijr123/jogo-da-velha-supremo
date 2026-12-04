@@ -30,40 +30,16 @@ Cada casa do tabuleiro principal abre um novo jogo da velha 3x3. A jogada atual 
 5. Vencer um mini-tabuleiro faz essa casa contar no tabuleiro principal.
 6. Quem conquistar 3 mini-tabuleiros em linha no tabuleiro principal vence a partida.
 
-## Como rodar localmente
+## Como rodar
 
-### Requisitos
-
-- Node.js 20.19+ (ou 22.12+) recomendado
-- npm instalado
-
-### Instalar dependências
-
-```bash
-npm install
-```
-
-### Iniciar em desenvolvimento
-
-```bash
-npm run dev
-```
-
-Abra no navegador:
-
-```text
-http://localhost:5173
-```
-
-### Gerar build de produção
-
-```bash
-npm run build
-```
+1. Instale o Node.js 20.19 ou superior na versão 20, ou 22.12 ou superior, e o npm.
+2. Na pasta do projeto, instale as dependências com `npm install`.
+3. Inicie o servidor de desenvolvimento com `npm run dev`.
+4. Abra no navegador o endereço exibido no terminal (normalmente `http://localhost:5173`).
 
 ## Como testar rapidamente
 
-1. Abra `http://localhost:3000`
+1. Abra o endereço exibido pelo servidor de desenvolvimento (normalmente `http://localhost:5173`)
 2. Escolha `2 jogadores` ou `Contra IA`
 3. Se usar IA, selecione símbolo e dificuldade
 4. Clique em `Começar partida`
